@@ -16,9 +16,9 @@ This sample references Revit 2021's `RevitAPI.dll` and `RevitAPIUI.dll`.
 
 ## Building DeleteWalls.sln
 
-Find `RevitAPI.dll` and `RevitAPIUI.dll` in your Revit 2024 install location and note its location. 
+Find `RevitAPI.dll` and `RevitAPIUI.dll` in your Revit 2024 install location and note its location.
 
-Clone this repository and open `DeleteWalls.sln` in Visual Studio.  
+Clone this repository and open `DeleteWalls.sln` in Visual Studio.
 
 In the DeleteWalls C# project, repair the references  `RevitAPI` and `RevitAPIUI`.  You can do this by removing and re-adding the references, or by opening the `DeleteWalls.csproj` for edit and manually updating the reference paths.
 
@@ -34,5 +34,4 @@ Edit the .addin file and edit the `<Assembly>` value to point to the location of
 
 Start up Revit and open a Revit file.
 
-Under the Add-Ins ribbon tab, click the **External Tools** drop-down, then click **DeleteWalls**.
-
+Under the Add-Ins ribbon tab, click the __External Tools__ drop-down, then click __DeleteWalls__.
